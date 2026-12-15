@@ -1,6 +1,6 @@
 # SmartPark App
 
-SmartPark is a Flutter parking app for finding lots, checking availability, booking slots, and managing parking activity from a mobile or desktop client.
+SmartPark is a Flutter parking app for finding lots, checking availability, booking slots, and managing parking activity from a mobile client.
 
 <img width="240" height="506" alt="Screenshot 2026-08-02 073651" src="https://github.com/user-attachments/assets/6ec40497-003c-4e09-a090-0609075ba06e" />
 <img width="275" height="515" alt="Screenshot 2026-08-02 073557" src="https://github.com/user-attachments/assets/529cd7e5-2506-46ea-ab98-585cacbc3366" />
